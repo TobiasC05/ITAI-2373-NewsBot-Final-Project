@@ -1,5 +1,50 @@
 # NewsBot Intelligence System 2.0
 
+## Individual GitHub Submission
+
+**Student:** Tobias Chow  
+**Course:** ITAI 2373 – Natural Language Processing  
+**Group:** NLP Builders
+
+This repository is my individual GitHub submission for the NewsBot Intelligence System 2.0 group final project.
+
+The project was collaboratively developed by four team members, building upon the original midterm NewsBot system. This repository was forked from the group final project repository to satisfy the individual GitHub submission requirement.
+
+**Original Group Repository:**  
+https://github.com/malekoman14-ship-it/Final-Project 
+
+**My Individual Repository:**  
+https://github.com/TobiasC05/ITAI-2373-NewsBot-Final-Project
+
+## Project Overview
+
+NewsBot Intelligence System 2.0 integrates advanced NLP techniques across four core system modules:
+
+- **Module A:** Advanced Content Analysis Engine
+- **Module B:** Language Understanding and Generation
+- **Module C:** Multilingual Intelligence
+- **Module D:** Conversational Interface
+
+## My Contributions
+
+My individual contributions to the original NewsBot system focused on:
+
+- **Module 3:** TF-IDF Feature Extraction and Analysis
+- **Module 4:** Part-of-Speech (POS) Pattern Analysis
+
+These foundational components support the enhanced NLP capabilities of NewsBot Intelligence System 2.0.
+
+## Team Members
+
+- Oman Malek
+- Tobias Chow
+- Mahdi Mohammadkhani
+- Cristal Williams
+
+## Team Collaboration
+
+The final project integrates concepts from all 12 NLP course modules and represents the combined work of the group. All original team contributions and collaborative work are preserved and acknowledged.
+
 ITAI 2373 final project · Oman Malek, Tobias Chow, Cris Williams, and Mahdi Mohammadkhani · NewsBotTeam
 
 NewsBot classifies articles, discovers topics, compares bilingual coverage, and answers follow-up questions against a collection with source links.
